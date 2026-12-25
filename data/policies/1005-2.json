@@ -1,0 +1,739 @@
+{
+ "id": "1005-2",
+ "title": "Regulation E § 1005.2: Definitions",
+ "url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/2/",
+ "source": "https://raw.githubusercontent.com/cfpb/regulations-xml/f00f32f40fed9ad7848ff63da483af876a70095e/regulation/1005/2018-01305.xml",
+ "nodes": [
+  {
+   "label": "1005-2-p1",
+   "cite": "§ 1005.2(p1)",
+   "title": "",
+   "text": "Except as otherwise provided in subpart B, for purposes of this part, the following definitions apply:",
+   "children": []
+  },
+  {
+   "label": "1005-2-a",
+   "cite": "§ 1005.2(a)",
+   "title": "",
+   "text": "",
+   "children": [
+    {
+     "label": "1005-2-a-1",
+     "cite": "§ 1005.2(a)(1)",
+     "title": "",
+     "text": "“Access device” means a card, code, or other means of access to a consumer's account, or any combination thereof, that may be used by the consumer to initiate electronic fund transfers.",
+     "children": []
+    },
+    {
+     "label": "1005-2-a-2",
+     "cite": "§ 1005.2(a)(2)",
+     "title": "",
+     "text": "An access device becomes an “accepted access device” when the consumer:",
+     "children": [
+      {
+       "label": "1005-2-a-2-i",
+       "cite": "§ 1005.2(a)(2)(i)",
+       "title": "",
+       "text": "Requests and receives, or signs, or uses (or authorizes another to use) the access device to transfer money between accounts or to obtain money, property, or services;",
+       "children": []
+      },
+      {
+       "label": "1005-2-a-2-ii",
+       "cite": "§ 1005.2(a)(2)(ii)",
+       "title": "",
+       "text": "Requests validation of an access device issued on an unsolicited basis; or",
+       "children": []
+      },
+      {
+       "label": "1005-2-a-2-iii",
+       "cite": "§ 1005.2(a)(2)(iii)",
+       "title": "",
+       "text": "Receives an access device in renewal of, or in substitution for, an accepted access device from either the financial institution that initially issued the device or a successor.",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "1005-2-b",
+   "cite": "§ 1005.2(b)",
+   "title": "",
+   "text": "",
+   "children": [
+    {
+     "label": "1005-2-b-1",
+     "cite": "§ 1005.2(b)(1)",
+     "title": "",
+     "text": "“Account” means a demand deposit (checking), savings, or other consumer asset account (other than an occasional or incidental credit balance in a credit plan) held directly or indirectly by a financial institution and established primarily for personal, family, or household purposes.",
+     "children": []
+    },
+    {
+     "label": "1005-2-b-2",
+     "cite": "§ 1005.2(b)(2)",
+     "title": "",
+     "text": "The term does not include an account held by a financial institution under a bona fide trust agreement.",
+     "children": []
+    },
+    {
+     "label": "1005-2-b-3",
+     "cite": "§ 1005.2(b)(3)",
+     "title": "",
+     "text": "The term includes a prepaid account.",
+     "children": [
+      {
+       "label": "1005-2-b-3-i",
+       "cite": "§ 1005.2(b)(3)(i)",
+       "title": "",
+       "text": "“Prepaid account” means:",
+       "children": [
+        {
+         "label": "1005-2-b-3-i-A",
+         "cite": "§ 1005.2(b)(3)(i)(A)",
+         "title": "",
+         "text": "A “payroll card account,” which is an account that is directly or indirectly established through an employer and to which electronic fund transfers of the consumer's wages, salary, or other employee compensation (such as commissions) are made on a recurring basis, whether the account is operated or managed by the employer, a third-party payroll processor, a depository institution, or any other person; or",
+         "children": []
+        },
+        {
+         "label": "1005-2-b-3-i-B",
+         "cite": "§ 1005.2(b)(3)(i)(B)",
+         "title": "",
+         "text": "A “government benefit account,” as defined in § 1005.15(a)(2); or",
+         "children": []
+        },
+        {
+         "label": "1005-2-b-3-i-C",
+         "cite": "§ 1005.2(b)(3)(i)(C)",
+         "title": "",
+         "text": "An account that is marketed or labeled as “prepaid” and that is redeemable upon presentation at multiple, unaffiliated merchants for goods or services or usable at automated teller machines; or",
+         "children": []
+        },
+        {
+         "label": "1005-2-b-3-i-D",
+         "cite": "§ 1005.2(b)(3)(i)(D)",
+         "title": "",
+         "text": "An account:",
+         "children": [
+          {
+           "label": "1005-2-b-3-i-D-1",
+           "cite": "§ 1005.2(b)(3)(i)(D)(1)",
+           "title": "",
+           "text": "That is issued on a prepaid basis in a specified amount or not issued on a prepaid basis but capable of being loaded with funds thereafter,",
+           "children": []
+          },
+          {
+           "label": "1005-2-b-3-i-D-2",
+           "cite": "§ 1005.2(b)(3)(i)(D)(2)",
+           "title": "",
+           "text": "Whose primary function is to conduct transactions with multiple, unaffiliated merchants for goods or services, or at automated teller machines, or to conduct person-to-person transfers, and",
+           "children": []
+          },
+          {
+           "label": "1005-2-b-3-i-D-3",
+           "cite": "§ 1005.2(b)(3)(i)(D)(3)",
+           "title": "",
+           "text": "That is not a checking account, share draft account, or negotiable order of withdrawal account.",
+           "children": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "label": "1005-2-b-3-ii",
+       "cite": "§ 1005.2(b)(3)(ii)",
+       "title": "",
+       "text": "For purposes of paragraphs (b)(3)(i)(C) and (D) of this section, the term “prepaid account” does not include:",
+       "children": [
+        {
+         "label": "1005-2-b-3-ii-A",
+         "cite": "§ 1005.2(b)(3)(ii)(A)",
+         "title": "",
+         "text": "An account that is loaded only with funds from a health savings account, flexible spending arrangement, medical savings account, health reimbursement arrangement, dependent care assistance program, or transit or parking reimbursement arrangement;",
+         "children": []
+        },
+        {
+         "label": "1005-2-b-3-ii-B",
+         "cite": "§ 1005.2(b)(3)(ii)(B)",
+         "title": "",
+         "text": "An account that is directly or indirectly established through a third party and loaded only with qualified disaster relief payments;",
+         "children": []
+        },
+        {
+         "label": "1005-2-b-3-ii-C",
+         "cite": "§ 1005.2(b)(3)(ii)(C)",
+         "title": "",
+         "text": "The person-to-person functionality of an account established by or through the United States government whose primary function is to conduct closed-loop transactions on U.S. military installations or vessels, or similar government facilities;",
+         "children": []
+        },
+        {
+         "label": "1005-2-b-3-ii-D",
+         "cite": "§ 1005.2(b)(3)(ii)(D)",
+         "title": "",
+         "text": "",
+         "children": [
+          {
+           "label": "1005-2-b-3-ii-D-1",
+           "cite": "§ 1005.2(b)(3)(ii)(D)(1)",
+           "title": "",
+           "text": "A gift certificate as defined in § 1005.20(a)(1) and (b);",
+           "children": []
+          },
+          {
+           "label": "1005-2-b-3-ii-D-2",
+           "cite": "§ 1005.2(b)(3)(ii)(D)(2)",
+           "title": "",
+           "text": "A store gift card as defined in § 1005.20(a)(2) and (b);",
+           "children": []
+          },
+          {
+           "label": "1005-2-b-3-ii-D-3",
+           "cite": "§ 1005.2(b)(3)(ii)(D)(3)",
+           "title": "",
+           "text": "A loyalty, award, or promotional gift card as defined in § 1005.20(a)(4), or that satisfies the criteria in § 1005.20(a)(4)(i) and (ii) and is excluded from § 1005.20 pursuant to § 1005.20(b)(4); or",
+           "children": []
+          },
+          {
+           "label": "1005-2-b-3-ii-D-4",
+           "cite": "§ 1005.2(b)(3)(ii)(D)(4)",
+           "title": "",
+           "text": "A general-use prepaid card as defined in § 1005.20(a)(3) and (b) that is both marketed and labeled as a gift card or gift certificate; or",
+           "children": []
+          }
+         ]
+        },
+        {
+         "label": "1005-2-b-3-ii-E",
+         "cite": "§ 1005.2(b)(3)(ii)(E)",
+         "title": "",
+         "text": "An account established for distributing needs-tested benefits in a program established under state or local law or administered by a state or local agency, as set forth in § 1005.15(a)(2).",
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "1005-2-c",
+   "cite": "§ 1005.2(c)",
+   "title": "",
+   "text": "“Act” means the Electronic Fund Transfer Act (Title IX of the Consumer Credit Protection Act, 15 U.S.C. 1693 et seq.).",
+   "children": []
+  },
+  {
+   "label": "1005-2-d",
+   "cite": "§ 1005.2(d)",
+   "title": "",
+   "text": "“Business day” means any day on which the offices of the consumer's financial institution are open to the public for carrying on substantially all business functions.",
+   "children": []
+  },
+  {
+   "label": "1005-2-e",
+   "cite": "§ 1005.2(e)",
+   "title": "",
+   "text": "“Consumer” means a natural person.",
+   "children": []
+  },
+  {
+   "label": "1005-2-f",
+   "cite": "§ 1005.2(f)",
+   "title": "",
+   "text": "“Credit” means the right granted by a financial institution to a consumer to defer payment of debt, incur debt and defer its payment, or purchase property or services and defer payment therefor.",
+   "children": []
+  },
+  {
+   "label": "1005-2-g",
+   "cite": "§ 1005.2(g)",
+   "title": "",
+   "text": "“Electronic fund transfer” is defined in § 1005.3.",
+   "children": []
+  },
+  {
+   "label": "1005-2-h",
+   "cite": "§ 1005.2(h)",
+   "title": "",
+   "text": "“Electronic terminal” means an electronic device, other than a telephone operated by a consumer, through which a consumer may initiate an electronic fund transfer. The term includes, but is not limited to, point-of-sale terminals, automated teller machines (ATMs), and cash dispensing machines.",
+   "children": []
+  },
+  {
+   "label": "1005-2-i",
+   "cite": "§ 1005.2(i)",
+   "title": "",
+   "text": "“Financial institution” means a bank, savings association, credit union, or any other person that directly or indirectly holds an account belonging to a consumer, or that issues an access device and agrees with a consumer to provide electronic fund transfer services, other than a person excluded from coverage of this part by section 1029 of the Consumer Financial Protection Act of 2010, Title X of the Dodd-Frank Wall Street Reform and Consumer Protection Act, Public Law 111-203, 124 Stat. 1376.",
+   "children": []
+  },
+  {
+   "label": "1005-2-j",
+   "cite": "§ 1005.2(j)",
+   "title": "",
+   "text": "“Person” means a natural person or an organization, including a corporation, government agency, estate, trust, partnership, proprietorship, cooperative, or association.",
+   "children": []
+  },
+  {
+   "label": "1005-2-k",
+   "cite": "§ 1005.2(k)",
+   "title": "",
+   "text": "“Preauthorized electronic fund transfer” means an electronic fund transfer authorized in advance to recur at substantially regular intervals.",
+   "children": []
+  },
+  {
+   "label": "1005-2-l",
+   "cite": "§ 1005.2(l)",
+   "title": "",
+   "text": "“State” means any state, territory, or possession of the United States; the District of Columbia; the Commonwealth of Puerto Rico; or any political subdivision of the thereof in this paragraph (l).",
+   "children": []
+  },
+  {
+   "label": "1005-2-m",
+   "cite": "§ 1005.2(m)",
+   "title": "",
+   "text": "“Unauthorized electronic fund transfer” means an electronic fund transfer from a consumer's account initiated by a person other than the consumer without actual authority to initiate the transfer and from which the consumer receives no benefit. The term does not include an electronic fund transfer initiated:",
+   "children": [
+    {
+     "label": "1005-2-m-1",
+     "cite": "§ 1005.2(m)(1)",
+     "title": "",
+     "text": "By a person who was furnished the access device to the consumer's account by the consumer, unless the consumer has notified the financial institution that transfers by that person are no longer authorized;",
+     "children": []
+    },
+    {
+     "label": "1005-2-m-2",
+     "cite": "§ 1005.2(m)(2)",
+     "title": "",
+     "text": "With fraudulent intent by the consumer or any person acting in concert with the consumer; or",
+     "children": []
+    },
+    {
+     "label": "1005-2-m-3",
+     "cite": "§ 1005.2(m)(3)",
+     "title": "",
+     "text": "By the financial institution or its employee.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "1005-2-a-Interp",
+   "cite": "Regulation E Comment 2(a)",
+   "title": "2(a) Access Device",
+   "text": "",
+   "children": [
+    {
+     "label": "1005-2-a-Interp-1",
+     "cite": "Regulation E Comment 2(a)-1",
+     "title": "Examples.",
+     "text": "The term “access device” includes debit cards, personal identification numbers (PINs), telephone transfer and telephone bill payment codes, and other means that may be used by a consumer to initiate an electronic fund transfer (EFT) to or from a consumer account. The term does not include magnetic tape or other devices used internally by a financial institution to initiate electronic transfers.",
+     "children": []
+    },
+    {
+     "label": "1005-2-a-Interp-2",
+     "cite": "Regulation E Comment 2(a)-2",
+     "title": "Checks used to capture information.",
+     "text": "The term “access device” does not include a check or draft used to capture the Magnetic Ink Character Recognition (MICR) encoding to initiate a one-time automated clearinghouse (ACH) debit. For example, if a consumer authorizes a one-time ACH debit from the consumer's account using a blank, partially completed, or fully completed and signed check for the merchant to capture the routing, account, and serial numbers to initiate the debit, the check is not an access device. (Although the check is not an access device under Regulation E, the transaction is nonetheless covered by the regulation. See comment 3(b)(1)-1.v.)",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "1005-2-b-Interp",
+   "cite": "Regulation E Comment 2(b)",
+   "title": "2(b) Account",
+   "text": "",
+   "children": [
+    {
+     "label": "1005-2-b-Interp-1",
+     "cite": "Regulation E Comment 2(b)-1",
+     "title": "Consumer asset account.",
+     "text": "The term “consumer asset account” includes:",
+     "children": [
+      {
+       "label": "1005-2-b-Interp-1-i",
+       "cite": "Regulation E Comment 2(b)-1.i",
+       "title": "",
+       "text": "Club accounts, such as vacation clubs. In many cases, however, these accounts are exempt from the regulation under § 1005.3(c)(5) because all electronic transfers to or from the account have been preauthorized by the consumer and involve another account of the consumer at the same institution.",
+       "children": []
+      },
+      {
+       "label": "1005-2-b-Interp-1-ii",
+       "cite": "Regulation E Comment 2(b)-1.ii",
+       "title": "",
+       "text": "A retail repurchase agreement (repo), which is a loan made to a financial institution by a consumer that is collateralized by government or government-insured securities.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "1005-2-b-Interp-2",
+     "cite": "Regulation E Comment 2(b)-2",
+     "title": "Certain employment-related cards not covered.",
+     "text": "Examples of accounts not covered by Regulation E (12 CFR Part 1005) include:",
+     "children": [
+      {
+       "label": "1005-2-b-Interp-3-i",
+       "cite": "Regulation E Comment 2(b)-3.i",
+       "title": "",
+       "text": "Profit-sharing and pension accounts established under a trust agreement, which are exempt under § 1005.2(b)(2).",
+       "children": []
+      },
+      {
+       "label": "1005-2-b-Interp-3-ii",
+       "cite": "Regulation E Comment 2(b)-3.ii",
+       "title": "",
+       "text": "Escrow accounts, such as those established to ensure payment of items such as real estate taxes, insurance premiums, or completion of repairs or improvements.",
+       "children": []
+      },
+      {
+       "label": "1005-2-b-Interp-3-iii",
+       "cite": "Regulation E Comment 2(b)-3.iii",
+       "title": "",
+       "text": "Accounts for accumulating funds to purchase U.S. savings bonds.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "1005-2-b-2-Interp",
+     "cite": "Regulation E Comment 2(b)(2)",
+     "title": "Paragraph 2(b)(2)",
+     "text": "",
+     "children": [
+      {
+       "label": "1005-2-b-2-Interp-1",
+       "cite": "Regulation E Comment 2(b)(2)-1",
+       "title": "Bona fide trust agreements.",
+       "text": "The term “bona fide trust agreement” is not defined by the Act or regulation; therefore, financial institutions must look to state or other applicable law for interpretation.",
+       "children": []
+      },
+      {
+       "label": "1005-2-b-2-Interp-2",
+       "cite": "Regulation E Comment 2(b)(2)-2",
+       "title": "Custodial agreements.",
+       "text": "An account held under a custodial agreement that qualifies as a trust under the Internal Revenue Code, such as an individual retirement account, is considered to be held under a trust agreement for purposes of Regulation E.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "1005-2-b-3-Interp",
+     "cite": "Regulation E Comment 2(b)(3)",
+     "title": "Paragraph 2(b)(3).",
+     "text": "",
+     "children": [
+      {
+       "label": "1005-2-b-3-i-Interp",
+       "cite": "Regulation E Comment 2(b)(3)(i)",
+       "title": "Paragraph 2(b)(3)(i).",
+       "text": "",
+       "children": [
+        {
+         "label": "1005-2-b-3-i-Interp-1",
+         "cite": "Regulation E Comment 2(b)(3)(i)-1",
+         "title": "Debit card includes prepaid card.",
+         "text": "For purposes of subpart A of Regulation E, unless otherwise specified, the term debit card also includes a prepaid card.",
+         "children": []
+        },
+        {
+         "label": "1005-2-b-3-i-Interp-2",
+         "cite": "Regulation E Comment 2(b)(3)(i)-2",
+         "title": "Certain employment-related cards not covered as payroll card accounts.",
+         "text": "The term “payroll card account” does not include an account used solely to disburse incentive-based payments (other than commissions which can represent the primary means through which a consumer is paid), such as bonuses, which are unlikely to be a consumer's primary source of salary or other compensation. The term also does not include an account used solely to make disbursements unrelated to compensation, such as petty cash reimbursements or travel per diem payments. Similarly, a payroll card account does not include an account that is used in isolated instances to which an employer typically does not make recurring payments, such as when providing final payments or in emergency situations when other payment methods are unavailable. While such accounts would not be payroll card accounts, such accounts could constitute prepaid accounts generally, provided the other conditions of the definition of that term in § 1005.2(b)(3) are satisfied. In addition, all transactions involving the transfer of funds to or from a payroll card account or prepaid account are covered by the regulation, even if a particular transaction involves payment of a bonus, other incentive-based payment, or reimbursement, or the transaction does not represent a transfer of wages, salary, or other employee compensation.",
+         "children": []
+        },
+        {
+         "label": "1005-2-b-3-i-Interp-3",
+         "cite": "Regulation E Comment 2(b)(3)(i)-3",
+         "title": "Marketed or labeled as “prepaid.”",
+         "text": "The term “marketed or labeled as `prepaid' ” means promoting or advertising an account using the term “prepaid.” For example, an account is marketed or labeled as prepaid if the term “prepaid” appears on the access device associated with the account or the access device's packaging materials, or on a display, advertisement, or other publication to promote purchase or use of the account. An account may be marketed or labeled as prepaid if the financial institution, its service provider, including a program manager, or the payment network on which an access device for the account is used, promotes or advertises, or contracts with another party to promote or advertise, the account using the label “prepaid.” A product or service that is marketed or labeled as prepaid is not a “prepaid account” pursuant to § 1005.2(b)(3)(i)(C) if it does not otherwise meet the definition of account under § 1005.2(b)(1).",
+         "children": []
+        },
+        {
+         "label": "1005-2-b-3-i-Interp-4",
+         "cite": "Regulation E Comment 2(b)(3)(i)-4",
+         "title": "Issued on a prepaid basis.",
+         "text": "To be issued on a prepaid basis, a prepaid account must be loaded with funds when it is first provided to the consumer for use. For example, if a consumer purchases a prepaid account and provides funds that are loaded onto a card at the time of purchase, the prepaid account is issued on a prepaid basis.",
+         "children": []
+        },
+        {
+         "label": "1005-2-b-3-i-Interp-5",
+         "cite": "Regulation E Comment 2(b)(3)(i)-5",
+         "title": "Capable of being loaded with funds.",
+         "text": "A prepaid account that is not issued on a prepaid basis but is capable of being loaded with funds thereafter includes a prepaid card issued to a consumer with a zero balance to which funds may be loaded by the consumer or a third party subsequent to issuance.",
+         "children": []
+        },
+        {
+         "label": "1005-2-b-3-i-Interp-6",
+         "cite": "Regulation E Comment 2(b)(3)(i)-6",
+         "title": "Product acting as a pass-through vehicle for funds.",
+         "text": "To satisfy § 1005.2(b)(3)(i)(D), a prepaid account must be issued on a prepaid basis or be capable of being loaded with funds. This means that the prepaid account must be capable of holding funds, rather than merely acting as a pass-through vehicle. For example, if a product, such as a digital wallet, is only capable of storing a consumer's payment credentials for other accounts but is incapable of having funds stored on it, such a product is not a prepaid account. However, if a product allows a consumer to transfer funds, which can be stored before the consumer designates a destination for the funds, the product satisfies § 1005.2(b)(3)(i)(D).",
+         "children": []
+        },
+        {
+         "label": "1005-2-b-3-i-Interp-7",
+         "cite": "Regulation E Comment 2(b)(3)(i)-7",
+         "title": "Not required to be reloadable.",
+         "text": "Prepaid accounts need not be reloadable by the consumer or a third party.",
+         "children": []
+        },
+        {
+         "label": "1005-2-b-3-i-Interp-8",
+         "cite": "Regulation E Comment 2(b)(3)(i)-8",
+         "title": "Primary function.",
+         "text": "To satisfy § 1005.2(b)(3)(i)(D), an account's primary function must be to provide consumers with general transaction capability, which includes the general ability to use loaded funds to conduct transactions with multiple, unaffiliated merchants for goods or services, or at automated teller machines, or to conduct person-to-person transfers. This definition excludes accounts that provide such capability only incidentally. For example, the primary function of a brokerage account is to hold funds so that the consumer can conduct transactions through a licensed broker or firm, not to conduct transactions with multiple, unaffiliated merchants for good or services, or at automated teller machines, or to conduct person-to-person transfers. Similarly, the primary function of a savings account is to accrue interest on funds held in the account; such accounts restrict the extent to which the consumer can conduct general transactions and withdrawals. Accordingly, brokerage accounts and savings accounts do not satisfy § 1005.2(b)(3)(i)(D), and thus are not prepaid accounts as defined by § 1005.2(b)(3). The following examples provide additional guidance:",
+         "children": [
+          {
+           "label": "1005-2-b-3-i-Interp-8-i",
+           "cite": "Regulation E Comment 2(b)(3)(i)-8.i",
+           "title": "",
+           "text": "An account's primary function is to enable a consumer to conduct transactions with multiple, unaffiliated merchants for goods or services, at automated teller machines, or to conduct person-to-person transfers, even if the account also enables a third party to disburse funds to a consumer. For example, a prepaid account that conveys tax refunds or insurance proceeds to a consumer meets the primary function test if the account can be used, e.g., to purchase goods or services at multiple, unaffiliated merchants.",
+           "children": []
+          },
+          {
+           "label": "1005-2-b-3-i-Interp-8-ii",
+           "cite": "Regulation E Comment 2(b)(3)(i)-8.ii",
+           "title": "",
+           "text": "Whether an account satisfies § 1005.2(b)(3)(i)(D) is determined by reference to the account, not the access device associated with the account. An account satisfies § 1005.2(b)(3)(i)(D) even if the account's access device can be used for other purposes, for example, as a form of identification. Such accounts may include, for example, a prepaid account used to disburse student loan proceeds via a card device that can be used at unaffiliated merchants or to withdraw cash from an automated teller machine, even if that access device also acts as a student identification card.",
+           "children": []
+          },
+          {
+           "label": "1005-2-b-3-i-Interp-8-iii",
+           "cite": "Regulation E Comment 2(b)(3)(i)-8.iii",
+           "title": "",
+           "text": "Where multiple accounts are associated with the same access device, the primary function of each account is determined separately. One or more accounts can satisfy § 1005.2(b)(3)(i)(D) even if other accounts associated with the same access device do not. For example, a student identification card may act as an access device associated with two separate accounts: An account used to conduct transactions with multiple, unaffiliated merchants for goods or services, and an account used to conduct closed-loop transactions on campus. The account used to conduct transactions with multiple, unaffiliated merchants for goods or services satisfies § 1005.2(b)(3)(i)(D), even though the account used to conduct closed-loop transactions does not (and as such the latter is not a prepaid account as defined by § 1005.2(b)(3)).",
+           "children": []
+          },
+          {
+           "label": "1005-2-b-3-i-Interp-8-iv",
+           "cite": "Regulation E Comment 2(b)(3)(i)-8.iv",
+           "title": "",
+           "text": "An account satisfies § 1005.2(b)(3)(i)(D) if its primary function is to provide general transaction capability, even if an individual consumer does not in fact use it to conduct multiple transactions. For example, the fact that a consumer may choose to withdraw the entire account balance at an automated teller machine or transfer it to another account held by the consumer does not change the fact that the account's primary function is to provide general transaction capability.",
+           "children": []
+          },
+          {
+           "label": "1005-2-b-3-i-Interp-8-v",
+           "cite": "Regulation E Comment 2(b)(3)(i)-8.v",
+           "title": "",
+           "text": "An account whose primary function is other than to conduct transactions with multiple, unaffiliated merchants for goods or services, or at automated teller machines, or to conduct person-to-person transfers, does not satisfy § 1005.2(b)(3)(i)(D). Such accounts may include, for example, a product whose only function is to make a one-time transfer of funds into a separate prepaid account.",
+           "children": []
+          }
+         ]
+        },
+        {
+         "label": "1005-2-b-3-i-Interp-9",
+         "cite": "Regulation E Comment 2(b)(3)(i)-9",
+         "title": "Redeemable upon presentation at multiple, unaffiliated merchants.",
+         "text": "For guidance, see comments 20(a)(3)-1 and -2.",
+         "children": []
+        },
+        {
+         "label": "1005-2-b-3-i-Interp-10",
+         "cite": "Regulation E Comment 2(b)(3)(i)-10",
+         "title": "Person-to-person transfers.",
+         "text": "A prepaid account whose primary function is to conduct person-to-person transfers is an account that allows a consumer to send funds by electronic fund transfer to another consumer or business. An account may qualify as a prepaid account if its primary function is person-to-person transfers even if it is neither redeemable upon presentation at multiple, unaffiliated merchants for goods or services, nor usable at automated teller machines. A transaction involving a store gift card would not be a person-to-person transfer if it could only be used to make payments to the merchant or affiliated group of merchants on whose behalf the card was issued.",
+         "children": []
+        }
+       ]
+      },
+      {
+       "label": "1005-2-b-3-ii-Interp",
+       "cite": "Regulation E Comment 2(b)(3)(ii)",
+       "title": "Paragraph 2(b)(3)(ii).",
+       "text": "",
+       "children": [
+        {
+         "label": "1005-2-b-3-ii-Interp-1",
+         "cite": "Regulation E Comment 2(b)(3)(ii)-1",
+         "title": "Excluded health care and employee benefit related prepaid products.",
+         "text": "purposes of § 1005.2(b)(3)(ii)(A), “health savings account” means a health savings account as defined in 26 U.S.C. 223(d); “flexible spending arrangement” means a health benefits or a health flexible spending arrangement pursuant to 26 U.S.C. 125; “medical savings account” means an Archer MSA as defined in 26 U.S.C. 220(d); “health reimbursement arrangement” means a health reimbursement arrangement which is treated as employer-provided coverage under an accident or health plan for purposes of 26 U.S.C. 106; “dependent care assistance program” means a dependent care assistance program pursuant to 26 U.S.C. 129; and “transit or parking reimbursement arrangement” means a qualified transportation fringe benefit provided by an employer pursuant to 26 U.S.C. 132.",
+         "children": []
+        },
+        {
+         "label": "1005-2-b-3-ii-Interp-2",
+         "cite": "Regulation E Comment 2(b)(3)(ii)-2",
+         "title": "Excluded disaster relief funds.",
+         "text": "For purposes of § 1005.2(b)(3)(ii)(B), “qualified disaster relief funds” means funds made available through a qualified disaster relief program as defined in 26 U.S.C. 139(b).",
+         "children": []
+        },
+        {
+         "label": "1005-2-b-3-ii-Interp-3",
+         "cite": "Regulation E Comment 2(b)(3)(ii)-3",
+         "title": "Marketed and labeled as a gift card or gift certificate.",
+         "text": "Section 1005.2(b)(3)(ii)(D) excludes, among other things, reloadable general-use prepaid cards that are both marketed and labeled as gift cards or gift certificates, whereas § 1005.20(b)(2) excludes such products that are marketed or labeled as gift cards or gift certificates. Comment 20(b)(2)-2 describes, in part, a network-branded GPR card that is principally advertised as a less-costly alternative to a bank account but is promoted in a television, radio, newspaper, or internet advertisement, or on signage as “the perfect gift” during the holiday season. For purposes of § 1005.20, such a product would be considered marketed as a gift card or gift certificate because of this occasional holiday marketing activity. For purposes of § 1005.2(b)(3)(ii)(D), however, such a product would not be considered to be both marketed and labeled as a gift card or gift certificate and thus would be covered by the definition of prepaid account.",
+         "children": []
+        },
+        {
+         "label": "1005-2-b-3-ii-Interp-4",
+         "cite": "Regulation E Comment 2(b)(3)(ii)-4",
+         "title": "Loyalty, award, or promotional gift cards.",
+         "text": "Section 1005.2(b)(3)(ii)(D)(3) excludes loyalty, award, or promotional gift cards as defined in § 1005.20(a)(4); those cards are excluded from coverage under § 1005.20 pursuant to § 1005.20(b)(3). Section 1005.2(b)(3)(ii)(D)(3) also excludes cards that satisfy the criteria in § 1005.20(a)(4)(i) and (ii) and are excluded from coverage under § 1005.20 pursuant to § 1005.20(b)(4) because they are not marketed to the general public; such products are not required to set forth the disclosures enumerated in § 1005.20(a)(4)(iii) in order to be excluded pursuant to § 1005.2(b)(3)(ii)(D)(3).",
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "1005-2-d-Interp",
+   "cite": "Regulation E Comment 2(d)",
+   "title": "2(d) Business Day",
+   "text": "",
+   "children": [
+    {
+     "label": "1005-2-d-Interp-1",
+     "cite": "Regulation E Comment 2(d)-1",
+     "title": "Duration.",
+     "text": "Duration. A business day includes the entire 24-hour period ending at midnight, and a notice required by the regulation is effective even if given outside normal business hours. The regulation does not require, however, that a financial institution make telephone lines available on a 24-hour basis.",
+     "children": []
+    },
+    {
+     "label": "1005-2-d-Interp-2",
+     "cite": "Regulation E Comment 2(d)-2",
+     "title": "Substantially all business functions.",
+     "text": "Substantially all business functions include both the public and the back-office operations of the institution. For example, if the offices of an institution are open on Saturdays for handling some consumer transactions (such as deposits, withdrawals, and other teller transactions), but not for performing internal functions (such as investigating account errors), then Saturday is not a business day for that institution. In this case, Saturday does not count toward the business-day standard set by the regulation for reporting lost or stolen access devices, resolving errors, etc.",
+     "children": []
+    },
+    {
+     "label": "1005-2-d-Interp-3",
+     "cite": "Regulation E Comment 2(d)-3",
+     "title": "Short hours.",
+     "text": "A financial institution may determine, at its election, whether an abbreviated day is a business day. For example, if an institution engages in substantially all business functions until noon on Saturdays instead of its usual 3 p.m. closing, it may consider Saturday a business day.",
+     "children": []
+    },
+    {
+     "label": "1005-2-d-Interp-4",
+     "cite": "Regulation E Comment 2(d)-4",
+     "title": "Telephone line.",
+     "text": "Telephone line. If a financial institution makes a telephone line available on Sundays for reporting the loss or theft of an access device, but performs no other business functions, Sunday is not a business day under the substantially all business functions standard.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "1005-2-h-Interp",
+   "cite": "Regulation E Comment 2(h)",
+   "title": "2(h) Electronic Terminal",
+   "text": "",
+   "children": [
+    {
+     "label": "1005-2-h-Interp-1",
+     "cite": "Regulation E Comment 2(h)-1",
+     "title": "Point-of-sale (POS) payments initiated by telephone.",
+     "text": "Because the term “electronic terminal” excludes a telephone operated by a consumer, a financial institution need not provide a terminal receipt when:",
+     "children": [
+      {
+       "label": "1005-2-h-Interp-1-i",
+       "cite": "Regulation E Comment 2(h)-1.i",
+       "title": "",
+       "text": "A consumer uses a debit card at a public telephone to pay for the call.",
+       "children": []
+      },
+      {
+       "label": "1005-2-h-Interp-1-ii",
+       "cite": "Regulation E Comment 2(h)-1.ii",
+       "title": "",
+       "text": "A consumer initiates a transfer by a means analogous in function to a telephone, such as by home banking equipment or a facsimile machine.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "1005-2-h-Interp-2",
+     "cite": "Regulation E Comment 2(h)-2",
+     "title": "POS terminals.",
+     "text": "POS terminals. A POS terminal that captures data electronically, for debiting or crediting to a consumer's asset account, is an electronic terminal for purposes of Regulation E even if no access device is used to initiate the transaction. See § 1005.9 for receipt requirements.",
+     "children": []
+    },
+    {
+     "label": "1005-2-h-Interp-3",
+     "cite": "Regulation E Comment 2(h)-3",
+     "title": "Teller-operated terminals.",
+     "text": "A terminal or other computer equipment operated by an employee of a financial institution is not an electronic terminal for purposes of the regulation. However, transfers initiated at such terminals by means of a consumer's access device (using the consumer's PIN, for example) are EFTs and are subject to other requirements of the regulation. If an access device is used only for identification purposes or for determining the account balance, the transfers are not EFTs for purposes of the regulation.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "1005-2-k-Interp",
+   "cite": "Regulation E Comment 2(k)",
+   "title": "2(k) Preauthorized Electronic Fund Transfer",
+   "text": "",
+   "children": [
+    {
+     "label": "1005-2-k-Interp-1",
+     "cite": "Regulation E Comment 2(k)-1",
+     "title": "Advance authorization.",
+     "text": "A preauthorized electronic fund transfer under Regulation E is one authorized by the consumer in advance of a transfer that will take place on a recurring basis, at substantially regular intervals, and will require no further action by the consumer to initiate the transfer. In a bill-payment system, for example, if the consumer authorizes a financial institution to make monthly payments to a payee by means of EFTs, and the payments take place without further action by the consumer, the payments are preauthorized EFTs. In contrast, if the consumer must take action each month to initiate a payment (such as by entering instructions on a touch-tone telephone or home computer), the payments are not preauthorized EFTs.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "1005-2-m-Interp",
+   "cite": "Regulation E Comment 2(m)",
+   "title": "2(m) Unauthorized Electronic Fund Transfer",
+   "text": "",
+   "children": [
+    {
+     "label": "1005-2-m-Interp-1",
+     "cite": "Regulation E Comment 2(m)-1",
+     "title": "Transfer by institution's employee.",
+     "text": "A consumer has no liability for erroneous or fraudulent transfers initiated by an employee of a financial institution.",
+     "children": []
+    },
+    {
+     "label": "1005-2-m-Interp-2",
+     "cite": "Regulation E Comment 2(m)-2",
+     "title": "Authority.",
+     "text": "If a consumer furnishes an access device and grants authority to make transfers to a person (such as a family member or co-worker) who exceeds the authority given, the consumer is fully liable for the transfers unless the consumer has notified the financial institution that transfers by that person are no longer authorized.",
+     "children": []
+    },
+    {
+     "label": "1005-2-m-Interp-3",
+     "cite": "Regulation E Comment 2(m)-3",
+     "title": "Access device obtained through robbery or fraud.",
+     "text": "An unauthorized EFT includes a transfer initiated by a person who obtained the access device from the consumer through fraud or robbery.",
+     "children": []
+    },
+    {
+     "label": "1005-2-m-Interp-4",
+     "cite": "Regulation E Comment 2(m)-4",
+     "title": "Forced initiation.",
+     "text": "Forced initiation. An EFT at an ATM is an unauthorized transfer if the consumer has been induced by force to initiate the transfer.",
+     "children": []
+    },
+    {
+     "label": "1005-2-m-Interp-5",
+     "cite": "Regulation E Comment 2(m)-5",
+     "title": "Reversal of direct deposits.",
+     "text": "The reversal of a direct deposit made in error is not an unauthorized EFT when it involves:",
+     "children": [
+      {
+       "label": "1005-2-m-Interp-5-i",
+       "cite": "Regulation E Comment 2(m)-5.i",
+       "title": "",
+       "text": "A credit made to the wrong consumer's account;",
+       "children": []
+      },
+      {
+       "label": "1005-2-m-Interp-5-ii",
+       "cite": "Regulation E Comment 2(m)-5.ii",
+       "title": "",
+       "text": "A duplicate credit made to a consumer's account; or",
+       "children": []
+      },
+      {
+       "label": "1005-2-m-Interp-5-iii",
+       "cite": "Regulation E Comment 2(m)-5.iii",
+       "title": "",
+       "text": "A credit in the wrong amount (for example, when the amount credited to the consumer's account differs from the amount in the transmittal instructions).",
+       "children": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

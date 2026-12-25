@@ -1,0 +1,9 @@
+chromadb>=1.5,<2
+lxml>=6
+openai>=3,<4
+python-dotenv>=1
+rank-bm25==0.2.2
+sentence-transformers>=6,<7
+snowballstemmer>=3
+streamlit>=1.40,<2
+pytest>=9

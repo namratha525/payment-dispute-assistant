@@ -1,0 +1,359 @@
+{
+ "id": "1026-11",
+ "title": "Regulation Z § 1026.11: Treatment of credit balances; account termination",
+ "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/11/",
+ "source": "https://raw.githubusercontent.com/cfpb/regulations-xml/f00f32f40fed9ad7848ff63da483af876a70095e/regulation/1026/2018-01305.xml",
+ "nodes": [
+  {
+   "label": "1026-11-a",
+   "cite": "§ 1026.11(a)",
+   "title": "Credit balances.",
+   "text": "When a credit balance in excess of $1 is created on a credit account (through transmittal of funds to a creditor in excess of the total balance due on an account, through rebates of unearned finance charges or insurance premiums, or through amounts otherwise owed to or held for the benefit of the consumer), the creditor shall:",
+   "children": [
+    {
+     "label": "1026-11-a-1",
+     "cite": "§ 1026.11(a)(1)",
+     "title": "",
+     "text": "Credit the amount of the credit balance to the consumer's account;",
+     "children": []
+    },
+    {
+     "label": "1026-11-a-2",
+     "cite": "§ 1026.11(a)(2)",
+     "title": "",
+     "text": "Refund any part of the remaining credit balance within seven business days from receipt of a written request from the consumer;",
+     "children": []
+    },
+    {
+     "label": "1026-11-a-3",
+     "cite": "§ 1026.11(a)(3)",
+     "title": "",
+     "text": "Make a good faith effort to refund to the consumer by cash, check, or money order, or credit to a deposit account of the consumer, any part of the credit balance remaining in the account for more than six months. No further action is required if the consumer's current location is not known to the creditor and cannot be traced through the consumer's last known address or telephone number.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "1026-11-b",
+   "cite": "§ 1026.11(b)",
+   "title": "Account termination.",
+   "text": "",
+   "children": [
+    {
+     "label": "1026-11-b-1",
+     "cite": "§ 1026.11(b)(1)",
+     "title": "",
+     "text": "A creditor shall not terminate an account prior to its expiration date solely because the consumer does not incur a finance charge.",
+     "children": []
+    },
+    {
+     "label": "1026-11-b-2",
+     "cite": "§ 1026.11(b)(2)",
+     "title": "",
+     "text": "Nothing in paragraph (b)(1) of this section prohibits a creditor from terminating an account that is inactive for three or more consecutive months. An account is inactive for purposes of this paragraph if no credit has been extended (such as by purchase, cash advance or balance transfer) and if the account has no outstanding balance.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "1026-11-c",
+   "cite": "§ 1026.11(c)",
+   "title": "Timely settlement of estate debts",
+   "text": "",
+   "children": [
+    {
+     "label": "1026-11-c-1",
+     "cite": "§ 1026.11(c)(1)",
+     "title": "General rule",
+     "text": "",
+     "children": [
+      {
+       "label": "1026-11-c-1-i",
+       "cite": "§ 1026.11(c)(1)(i)",
+       "title": "Reasonable policies and procedures required.",
+       "text": "For credit card accounts under an open-end (not home-secured) consumer credit plan, card issuers must adopt reasonable written policies and procedures designed to ensure that an administrator of an estate of a deceased accountholder can determine the amount of and pay any balance on the account in a timely manner.",
+       "children": []
+      },
+      {
+       "label": "1026-11-c-1-ii",
+       "cite": "§ 1026.11(c)(1)(ii)",
+       "title": "Application to joint accounts.",
+       "text": "Paragraph (c) of this section does not apply to the account of a deceased consumer if a joint accountholder remains on the account.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "1026-11-c-2",
+     "cite": "§ 1026.11(c)(2)",
+     "title": "Timely statement of balance",
+     "text": "",
+     "children": [
+      {
+       "label": "1026-11-c-2-i",
+       "cite": "§ 1026.11(c)(2)(i)",
+       "title": "Requirement.",
+       "text": "Upon request by the administrator of an estate, a card issuer must provide the administrator with the amount of the balance on a deceased consumer's account in a timely manner.",
+       "children": []
+      },
+      {
+       "label": "1026-11-c-2-ii",
+       "cite": "§ 1026.11(c)(2)(ii)",
+       "title": "Safe harbor.",
+       "text": "For purposes of paragraph (c)(2)(i) of this section, providing the amount of the balance on the account within 30 days of receiving the request is deemed to be timely.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "1026-11-c-3",
+     "cite": "§ 1026.11(c)(3)",
+     "title": "Limitations after receipt of request from administrator",
+     "text": "",
+     "children": [
+      {
+       "label": "1026-11-c-3-i",
+       "cite": "§ 1026.11(c)(3)(i)",
+       "title": "Limitation on fees and increases in annual percentage rates.",
+       "text": "After receiving a request from the administrator of an estate for the amount of the balance on a deceased consumer's account, a card issuer must not impose any fees on the account (such as a late fee, annual fee, or over-the-limit fee) or increase any annual percentage rate, except as provided by § 1026.55(b)(2).",
+       "children": []
+      },
+      {
+       "label": "1026-11-c-3-ii",
+       "cite": "§ 1026.11(c)(3)(ii)",
+       "title": "Limitation on trailing or residual interest.",
+       "text": "A card issuer must waive or rebate any additional finance charge due to a periodic interest rate if payment in full of the balance disclosed pursuant to paragraph (c)(2) of this section is received within 30 days after disclosure.",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "1026-11-a-Interp",
+   "cite": "Regulation Z Comment 11(a)",
+   "title": "11(a) Credit Balances",
+   "text": "",
+   "children": [
+    {
+     "label": "1026-11-a-Interp-1",
+     "cite": "Regulation Z Comment 11(a)-1",
+     "title": "Timing of refund.",
+     "text": "The creditor may also fulfill its obligations under § 1026.11 by:",
+     "children": [
+      {
+       "label": "1026-11-a-Interp-1-i",
+       "cite": "Regulation Z Comment 11(a)-1.i",
+       "title": "",
+       "text": "Refunding any credit balance to the consumer immediately.",
+       "children": []
+      },
+      {
+       "label": "1026-11-a-Interp-1-ii",
+       "cite": "Regulation Z Comment 11(a)-1.ii",
+       "title": "",
+       "text": "Refunding any credit balance prior to receiving a written request (under § 1026.11(a)(2)) from the consumer.",
+       "children": []
+      },
+      {
+       "label": "1026-11-a-Interp-1-iii",
+       "cite": "Regulation Z Comment 11(a)-1.iii",
+       "title": "",
+       "text": "Refunding any credit balance upon the consumer's oral or electronic request.",
+       "children": []
+      },
+      {
+       "label": "1026-11-a-Interp-1-iv",
+       "cite": "Regulation Z Comment 11(a)-1.iv",
+       "title": "",
+       "text": "Making a good faith effort to refund any credit balance before 6 months have passed. If that attempt is unsuccessful, the creditor need not try again to refund the credit balance at the end of the 6-month period.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "1026-11-a-Interp-2",
+     "cite": "Regulation Z Comment 11(a)-2",
+     "title": "Amount of refund.",
+     "text": "The phrases any part of the remaining credit balance in § 1026.11(a)(2) and any part of the credit balance remaining in the account in § 1026.11(a)(3) mean the amount of the credit balance at the time the creditor is required to make the refund. The creditor may take into consideration intervening purchases or other debits to the consumer's account (including those that have not yet been reflected on a periodic statement) that decrease or eliminate the credit balance.",
+     "children": []
+    },
+    {
+     "label": "1026-11-a-2-Interp",
+     "cite": "Regulation Z Comment 11(a)(2)",
+     "title": "Paragraph 11(a)(2)",
+     "text": "",
+     "children": [
+      {
+       "label": "1026-11-a-2-Interp-1",
+       "cite": "Regulation Z Comment 11(a)(2)-1",
+       "title": "Written requests—standing orders.",
+       "text": "The creditor is not required to honor standing orders requesting refunds of any credit balance that may be created on the consumer's account.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "1026-11-a-3-Interp",
+     "cite": "Regulation Z Comment 11(a)(3)",
+     "title": "Paragraph 11(a)(3)",
+     "text": "",
+     "children": [
+      {
+       "label": "1026-11-a-3-Interp-1",
+       "cite": "Regulation Z Comment 11(a)(3)-1",
+       "title": "Good faith effort to refund.",
+       "text": "The creditor must take positive steps to return any credit balance that has remained in the account for over 6 months. This includes, if necessary, attempts to trace the consumer through the consumer's last known address or telephone number, or both.",
+       "children": []
+      },
+      {
+       "label": "1026-11-a-3-Interp-2",
+       "cite": "Regulation Z Comment 11(a)(3)-2",
+       "title": "Good faith effort unsuccessful.",
+       "text": "Section 1026.11 imposes no further duties on the creditor if a good faith effort to return the balance is unsuccessful. The ultimate disposition of the credit balance (or any credit balance of $1 or less) is to be determined under other applicable law.",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "1026-11-b-Interp",
+   "cite": "Regulation Z Comment 11(b)",
+   "title": "11(b) Account Termination",
+   "text": "",
+   "children": [
+    {
+     "label": "1026-11-b-1-Interp",
+     "cite": "Regulation Z Comment 11(b)(1)",
+     "title": "Paragraph 11(b)(1)",
+     "text": "",
+     "children": [
+      {
+       "label": "1026-11-b-1-Interp-1",
+       "cite": "Regulation Z Comment 11(b)(1)-1",
+       "title": "Expiration date.",
+       "text": "The credit agreement determines whether or not an open-end plan has a stated expiration (maturity) date. Creditors that offer accounts with no stated expiration date are prohibited from terminating those accounts solely because a consumer does not incur a finance charge, even if credit cards or other access devices associated with the account expire after a stated period. Creditors may still terminate such accounts for inactivity consistent with § 1026.11(b)(2).",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "1026-11-c-Interp",
+   "cite": "Regulation Z Comment 11(c)",
+   "title": "11(c) Timely Settlement of Estate Debts",
+   "text": "",
+   "children": [
+    {
+     "label": "1026-11-c-Interp-1",
+     "cite": "Regulation Z Comment 11(c)-1",
+     "title": "Administrator of an estate.",
+     "text": "For purposes of § 1026.11(c), the term “administrator” means an administrator, executor, or any personal representative of an estate who is authorized to act on behalf of the estate.",
+     "children": []
+    },
+    {
+     "label": "1026-11-c-Interp-2",
+     "cite": "Regulation Z Comment 11(c)-2",
+     "title": "Examples.",
+     "text": "The following are examples of reasonable procedures that satisfy this rule:",
+     "children": [
+      {
+       "label": "1026-11-c-Interp-2-i",
+       "cite": "Regulation Z Comment 11(c)-2.i",
+       "title": "",
+       "text": "A card issuer may decline future transactions and terminate the account upon receiving reasonable notice of the consumer's death.",
+       "children": []
+      },
+      {
+       "label": "1026-11-c-Interp-2-ii",
+       "cite": "Regulation Z Comment 11(c)-2.ii",
+       "title": "",
+       "text": "A card issuer may credit the account for fees and charges imposed after the date of receiving reasonable notice of the consumer's death.",
+       "children": []
+      },
+      {
+       "label": "1026-11-c-Interp-2-iii",
+       "cite": "Regulation Z Comment 11(c)-2.iii",
+       "title": "",
+       "text": "A card issuer may waive the estate's liability for all charges made to the account after receiving reasonable notice of the consumer's death.",
+       "children": []
+      },
+      {
+       "label": "1026-11-c-Interp-2-iv",
+       "cite": "Regulation Z Comment 11(c)-2.iv",
+       "title": "",
+       "text": "A card issuer may authorize an agent to handle matters in accordance with the requirements of this rule.",
+       "children": []
+      },
+      {
+       "label": "1026-11-c-Interp-2-v",
+       "cite": "Regulation Z Comment 11(c)-2.v",
+       "title": "",
+       "text": "A card issuer may require administrators of an estate to provide documentation indicating authority to act on behalf of the estate.",
+       "children": []
+      },
+      {
+       "label": "1026-11-c-Interp-2-vi",
+       "cite": "Regulation Z Comment 11(c)-2.vi",
+       "title": "",
+       "text": "A card issuer may establish or designate a department, business unit, or communication channel for administrators, such as a specific mailing address or toll-free number, to handle matters in accordance with the requirements of this rule.",
+       "children": []
+      },
+      {
+       "label": "1026-11-c-Interp-2-vii",
+       "cite": "Regulation Z Comment 11(c)-2.vii",
+       "title": "",
+       "text": "",
+       "children": [
+        {
+         "label": "1026-11-c-Interp-2-vii-1",
+         "cite": "Regulation Z Comment 11(c)-2.vii.1",
+         "title": "",
+         "text": "A card issuer may direct administrators, who call a general customer service toll-free number or who send correspondence by mail to an address for general correspondence, to an appropriate customer service representative, department, business unit, or communication channel to handle matters in accordance with the requirements of this rule.",
+         "children": []
+        },
+        {
+         "label": "1026-11-c-Interp-2-vii-2",
+         "cite": "Regulation Z Comment 11(c)-2.vii.2",
+         "title": "",
+         "text": "Request by an administrator of an estate. A card issuer may receive a request for the amount of the balance on a deceased consumer's account in writing or by telephone call from the administrator of an estate. If a request is made in writing, such as by mail, the request is received on the date the card issuer receives the correspondence.",
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "1026-11-c-Interp-3",
+     "cite": "Regulation Z Comment 11(c)-3",
+     "title": "Timely statement of balance.",
+     "text": "A card issuer must disclose the balance on a deceased consumer's account, upon request by the administrator of the decedent's estate. A card issuer may provide the amount, if any, by a written statement or by telephone. This does not preclude a card issuer from providing the balance amount to appropriate persons, other than the administrator, such as the spouse or a relative of the decedent, who indicate that they may pay any balance. This provision does not relieve card issuers of the requirements to provide a periodic statement, under § 1026.5(b)(2). A periodic statement, under § 1026.5(b)(2), may satisfy the requirements of § 1026.11(c)(2), if provided within 30 days of receiving a request by an administrator of the estate.",
+     "children": []
+    },
+    {
+     "label": "1026-11-c-Interp-4",
+     "cite": "Regulation Z Comment 11(c)-4",
+     "title": "Imposition of fees and interest charges.",
+     "text": "Section 1026.11(c)(3) does not prohibit a card issuer from imposing fees and finance charges due to a periodic interest rate based on balances for days that precede the date on which the card issuer receives a request pursuant to § 1026.11(c)(2). For example, if the last day of the billing cycle is June 30 and the card issuer receives a request pursuant to § 1026.11(c)(2) on June 25, the card issuer may charge interest that accrued prior to June 25.",
+     "children": []
+    },
+    {
+     "label": "1026-11-c-Interp-5",
+     "cite": "Regulation Z Comment 11(c)-5",
+     "title": "Example.",
+     "text": "A card issuer receives a request from an administrator for the amount of the balance on a deceased consumer's account on March 1. The card issuer discloses to the administrator on March 25 that the balance is $1,000. If the card issuer receives payment in full of the $1,000 on April 24, the card issuer must waive or rebate any additional interest that accrued on the $1,000 balance between March 25 and April 24. If the card issuer receives a payment of $1,000 on April 25, the card issuer is not required to waive or rebate interest charges on the $1,000 balance in respect of the period between March 25 and April 25. If the card issuer receives a partial payment of $500 on April 24, the card issuer is not required to waive or rebate interest charges on the $1,000 balance in respect of the period between March 25 and April 25.",
+     "children": []
+    },
+    {
+     "label": "1026-11-c-Interp-6",
+     "cite": "Regulation Z Comment 11(c)-6",
+     "title": "Application to joint accounts.",
+     "text": "A card issuer may impose fees and charges on an account of a deceased consumer if a joint accountholder remains on the account. If only an authorized user remains on the account of a deceased consumer, however, then a card issuer may not impose fees and charges.",
+     "children": []
+    }
+   ]
+  }
+ ]
+}

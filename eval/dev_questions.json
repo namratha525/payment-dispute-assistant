@@ -1,0 +1,17 @@
+[
+{"id":"D01","question":"The ATM gave me less cash than it took out of my account. Is that an error my bank has to look into?","gold":["1005-11-a-1-v"]},
+{"id":"D02","question":"Can my bank charge me a fee for investigating a mistake on my account?","gold":["1005-11-c-Interp-3"]},
+{"id":"D03","question":"I was in hospital and couldn't report my lost debit card in time. Do I get longer?","gold":["1005-6-b-4","1005-6-b-4-Interp-1"]},
+{"id":"D04","question":"A mugger forced me to withdraw money at a cash machine. Is that treated as unauthorized?","gold":["1005-2-m-Interp-4"]},
+{"id":"D05","question":"Can a lender insist that I repay a loan through automatic debits?","gold":["1005-10-e-1","1005-10-e-1-Interp-1"]},
+{"id":"D06","question":"How fast does the card issuer have to post a refund once the store sends it?","gold":["1026-12-e-2"]},
+{"id":"D07","question":"Can my bank take money from my savings account to cover my unpaid credit card bill?","gold":["1026-12-d-1"]},
+{"id":"D08","question":"Do I need to try to sort things out with the shop before I refuse to pay the card company for a faulty product?","gold":["1026-12-c-3-i-A","1026-12-c-3-i-A-Interp-1"]},
+{"id":"D09","question":"Can they shut down my credit card account because I complained about a charge?","gold":["1026-13-d-3"]},
+{"id":"D10","question":"Will I get the fees back too if I cancel a remittance?","gold":["1005-34-b","1005-34-b-Interp-2"]},
+{"id":"D11","question":"The bank gave me a temporary credit and is now taking it back. What do they have to tell me?","gold":["1005-11-d-2","1005-11-d-2-i","1005-11-d-2-ii"]},
+{"id":"D12","question":"If the bank finds a mistake, how quickly must it fix my account?","gold":["1005-11-c-1","1005-11-c-2-iii"]},
+{"id":"D13","question":"Does it count if my wife calls the bank for me about my missing card?","gold":["1005-6-b-5-Interp-2"]},
+{"id":"D14","question":"My prepaid card was never registered. Am I still protected if someone steals the money on it?","gold":["1005-18-e-3-i"]},
+{"id":"D15","question":"I closed my account but then found a wrong withdrawal. Can I still report it?","gold":["1005-11-a-Interp-4"]}
+]

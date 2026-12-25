@@ -1,0 +1,102 @@
+{
+ "id": "1005-34",
+ "title": "Regulation E § 1005.34: Procedures for cancellation and refund of remittance transfers",
+ "url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/34/",
+ "source": "https://raw.githubusercontent.com/cfpb/regulations-xml/f00f32f40fed9ad7848ff63da483af876a70095e/regulation/1005/2018-01305.xml",
+ "nodes": [
+  {
+   "label": "1005-34-a",
+   "cite": "§ 1005.34(a)",
+   "title": "Sender right of cancellation and refund.",
+   "text": "Except as provided in § 1005.36(c), a remittance transfer provider shall comply with the requirements of this section with respect to any oral or written request to cancel a remittance transfer from the sender that is received by the provider no later than 30 minutes after the sender makes payment in connection with the remittance transfer if:",
+   "children": [
+    {
+     "label": "1005-34-a-1",
+     "cite": "§ 1005.34(a)(1)",
+     "title": "",
+     "text": "The request to cancel enables the provider to identify the sender's name and address or telephone number and the particular transfer to be cancelled; and",
+     "children": []
+    },
+    {
+     "label": "1005-34-a-2",
+     "cite": "§ 1005.34(a)(2)",
+     "title": "",
+     "text": "The transferred funds have not been picked up by the designated recipient or deposited into an account of the designated recipient.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "1005-34-b",
+   "cite": "§ 1005.34(b)",
+   "title": "Time limits and refund requirements.",
+   "text": "A remittance transfer provider shall refund, at no additional cost to the sender, the total amount of funds provided by the sender in connection with a remittance transfer, including any fees and, to the extent not prohibited by law, taxes imposed in connection with the remittance transfer, within three business days of receiving a sender's request to cancel the remittance transfer.",
+   "children": []
+  },
+  {
+   "label": "1005-34-a-Interp",
+   "cite": "Regulation E Comment 34(a)",
+   "title": "34(a) Sender Right of Cancellation and Refund.",
+   "text": "",
+   "children": [
+    {
+     "label": "1005-34-a-Interp-1",
+     "cite": "Regulation E Comment 34(a)-1",
+     "title": "Content of cancellation request.",
+     "text": "A request to cancel a remittance transfer is valid so long as the remittance transfer provider is able to identify the remittance transfer in question. For example, the sender could provide the confirmation number or code that would be used by the designated recipient to pick up the transfer or other identification number or code supplied by the remittance transfer provider in connection with the transfer, if such number or code is sufficient for the remittance transfer provider to identify the transfer. A remittance transfer provider may also request, or the sender may provide, the sender's email address instead of a physical address, so long as the remittance transfer provider is able to identify the transfer to which the request to cancel applies.",
+     "children": []
+    },
+    {
+     "label": "1005-34-a-Interp-2",
+     "cite": "Regulation E Comment 34(a)-2",
+     "title": "Notice of cancellation right.",
+     "text": "Section 1005.31 requires a remittance transfer provider to include an abbreviated notice of the sender's right to cancel a remittance transfer on the receipt or combined disclosure given under § 1005.31(b)(2) or (3). In addition, the remittance transfer provider must make available to a sender upon request, a notice providing a full description of the right to cancel a remittance transfer using language that is set forth in Model Form A-36 of Appendix A to this part or substantially similar language.",
+     "children": []
+    },
+    {
+     "label": "1005-34-a-Interp-3",
+     "cite": "Regulation E Comment 34(a)-3",
+     "title": "Thirty-minute cancellation right.",
+     "text": "A remittance transfer provider must comply with the cancellation and refund requirements of § 1005.34 if the cancellation request is received by the provider no later than 30 minutes after the sender makes payment. The provider may, at its option, provide a longer time period for cancellation. A provider must provide the 30-minute cancellation right regardless of the provider's normal business hours. For example, if an agent closes less than 30 minutes after the sender makes payment, the provider could opt to take cancellation requests through the telephone number disclosed on the receipt. The provider could also set a cutoff time after which the provider will not accept requests to send a remittance transfer. For example, a financial institution that closes at 5:00 p.m. could stop accepting payment for remittance transfers after 4:30 p.m.",
+     "children": []
+    },
+    {
+     "label": "1005-34-a-Interp-4",
+     "cite": "Regulation E Comment 34(a)-4",
+     "title": "Cancellation request provided to agent.",
+     "text": "A cancellation request provided by a sender to an agent of the remittance transfer provider is deemed to be received by the provider under § 1005.34(a) when received by the agent.",
+     "children": []
+    },
+    {
+     "label": "1005-34-a-Interp-5",
+     "cite": "Regulation E Comment 34(a)-5",
+     "title": "Payment made.",
+     "text": "For purposes of subpart B, payment is made, for example, when a sender provides cash to the remittance transfer provider or when payment is authorized.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "1005-34-b-Interp",
+   "cite": "Regulation E Comment 34(b)",
+   "title": "34(b) Time Limits and Refund Requirements.",
+   "text": "",
+   "children": [
+    {
+     "label": "1005-34-b-Interp-1",
+     "cite": "Regulation E Comment 34(b)-1",
+     "title": "Form of refund.",
+     "text": "At its discretion, a remittance transfer provider generally may issue a refund either in cash or in the same form of payment that was initially provided by the sender for the remittance transfer. For example, if the sender originally provided a credit card as payment for the transfer, the remittance transfer provider may issue a credit to the sender's credit card account in the amount of the payment. However, if a sender initially provided cash for the remittance transfer, a provider may issue a refund by check. For example, if the sender originally provided cash as payment for the transfer, the provider may mail a check to the sender in the amount of the payment.",
+     "children": []
+    },
+    {
+     "label": "1005-34-b-Interp-2",
+     "cite": "Regulation E Comment 34(b)-2",
+     "title": "Fees and taxes refunded.",
+     "text": "If a sender provides a timely request to cancel a remittance transfer, a remittance transfer provider must refund all funds provided by the sender in connection with the remittance transfer, including any fees and, to the extent not prohibited by law, taxes that have been imposed for the transfer, whether the fee or tax was assessed by the provider or a third party, such as an intermediary institution, the agent or bank in the recipient country, or a State or other governmental body.",
+     "children": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "k": 5,
+ "sections": 675,
+ "summary": {
+  "keyword": {
+   "found_top_k": 11,
+   "found_top_1": 5,
+   "mrr_at_10": 0.301,
+   "questions": 25
+  },
+  "embeddings": {
+   "found_top_k": 19,
+   "found_top_1": 10,
+   "mrr_at_10": 0.533,
+   "questions": 25
+  },
+  "hybrid": {
+   "found_top_k": 18,
+   "found_top_1": 10,
+   "mrr_at_10": 0.522,
+   "questions": 25
+  }
+ },
+ "ranks": {
+  "N01": {
+   "keyword": null,
+   "embeddings": 2,
+   "hybrid": 3
+  },
+  "N02": {
+   "keyword": 5,
+   "embeddings": 3,
+   "hybrid": 1
+  },
+  "N03": {
+   "keyword": null,
+   "embeddings": null,
+   "hybrid": null
+  },
+  "N04": {
+   "keyword": null,
+   "embeddings": 1,
+   "hybrid": 3
+  },
+  "N05": {
+   "keyword": 1,
+   "embeddings": 1,
+   "hybrid": 1
+  },
+  "N06": {
+   "keyword": 1,
+   "embeddings": 5,
+   "hybrid": 2
+  },
+  "N07": {
+   "keyword": null,
+   "embeddings": 10,
+   "hybrid": null
+  },
+  "N08": {
+   "keyword": null,
+   "embeddings": 1,
+   "hybrid": 5
+  },
+  "N09": {
+   "keyword": null,
+   "embeddings": 3,
+   "hybrid": 4
+  },
+  "N10": {
+   "keyword": null,
+   "embeddings": 3,
+   "hybrid": 3
+  },
+  "N11": {
+   "keyword": null,
+   "embeddings": 3,
+   "hybrid": 10
+  },
+  "N12": {
+   "keyword": 1,
+   "embeddings": 2,
+   "hybrid": 1
+  },
+  "N13": {
+   "keyword": 2,
+   "embeddings": 5,
+   "hybrid": 2
+  },
+  "N14": {
+   "keyword": null,
+   "embeddings": null,
+   "hybrid": null
+  },
+  "N15": {
+   "keyword": 2,
+   "embeddings": 1,
+   "hybrid": 1
+  },
+  "N16": {
+   "keyword": null,
+   "embeddings": null,
+   "hybrid": null
+  },
+  "N17": {
+   "keyword": 1,
+   "embeddings": 1,
+   "hybrid": 1
+  },
+  "N18": {
+   "keyword": null,
+   "embeddings": null,
+   "hybrid": null
+  },
+  "N19": {
+   "keyword": 4,
+   "embeddings": 2,
+   "hybrid": 1
+  },
+  "N20": {
+   "keyword": 2,
+   "embeddings": 1,
+   "hybrid": 1
+  },
+  "T01": {
+   "keyword": 9,
+   "embeddings": 1,
+   "hybrid": 2
+  },
+  "T02": {
+   "keyword": null,
+   "embeddings": null,
+   "hybrid": null
+  },
+  "T03": {
+   "keyword": 7,
+   "embeddings": 1,
+   "hybrid": 1
+  },
+  "T04": {
+   "keyword": 1,
+   "embeddings": 1,
+   "hybrid": 1
+  },
+  "T05": {
+   "keyword": 3,
+   "embeddings": 1,
+   "hybrid": 1
+  }
+ }
+}
